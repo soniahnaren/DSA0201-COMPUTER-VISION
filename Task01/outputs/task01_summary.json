@@ -1,0 +1,71 @@
+{
+  "tasks_processed": 5,
+  "results": [
+    {
+      "image": "urban_01.jpg",
+      "output_panel": "urban_01_pipeline.png",
+      "edge_pixels": 47417,
+      "orb_keypoints": 250,
+      "objects": {
+        "bus": 1,
+        "person": 9
+      },
+      "scene": "road traffic with pedestrians"
+    },
+    {
+      "image": "urban_02.jpg",
+      "output_panel": "urban_02_pipeline.png",
+      "edge_pixels": 59104,
+      "orb_keypoints": 250,
+      "objects": {
+        "bus": 1,
+        "car": 1
+      },
+      "scene": "road traffic"
+    },
+    {
+      "image": "urban_03.jpg",
+      "output_panel": "urban_03_pipeline.png",
+      "edge_pixels": 60840,
+      "orb_keypoints": 250,
+      "objects": {
+        "car": 10,
+        "person": 14,
+        "motorcycle": 3,
+        "truck": 2
+      },
+      "scene": "road traffic with pedestrians"
+    },
+    {
+      "image": "urban_04.jpg",
+      "output_panel": "urban_04_pipeline.png",
+      "edge_pixels": 74544,
+      "orb_keypoints": 250,
+      "objects": {
+        "truck": 1,
+        "motorcycle": 4,
+        "person": 8,
+        "car": 3
+      },
+      "scene": "road traffic with pedestrians"
+    },
+    {
+      "image": "urban_05.jpg",
+      "output_panel": "urban_05_pipeline.png",
+      "edge_pixels": 27524,
+      "orb_keypoints": 250,
+      "objects": {
+        "car": 3,
+        "motorcycle": 1,
+        "person": 1,
+        "stop sign": 1
+      },
+      "scene": "road traffic with pedestrians"
+    }
+  ],
+  "paradigm_comparison": {
+    "image_processing": "Pixel-to-pixel transforms (denoising, CLAHE, Canny) to improve signal quality.",
+    "computer_vision": "Semantic/geometric inference (segmentation, features, object detection, tracking).",
+    "computer_graphics": "Synthesizing images/3D scenes from models, shaders, lighting, and rendering rules."
+  }
+}
