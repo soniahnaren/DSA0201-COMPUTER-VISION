@@ -1,0 +1,58 @@
+{
+  "documents": [
+    {
+      "document": "id_card",
+      "correction_angle_deg": 4.0,
+      "regions": 6,
+      "ocr_lines": [
+        "DEMO CITY IDENTITY CARD",
+        "Name: Asha Verma",
+        "PHOTO",
+        "ID No: DC-2026-0042",
+        "D0B: 14-03-2001",
+        "SPECIMEN - NOT A REAL DOCUMENT"
+      ],
+      "exact_field_accuracy": 0.75,
+      "mean_text_similarity": 0.982
+    },
+    {
+      "document": "application_form",
+      "correction_angle_deg": -5.99,
+      "regions": 6,
+      "ocr_lines": [
+        "SERVICE APPLICATION FORM",
+        "Applicant: Rahul Nair",
+        "PHOTO",
+        "Ward: 17",
+        "Request: Water Connection",
+        "SPECIMEN - NOT A REAL DOCUMENT"
+      ],
+      "exact_field_accuracy": 1.0,
+      "mean_text_similarity": 1.0
+    },
+    {
+      "document": "certificate",
+      "correction_angle_deg": 2.5,
+      "regions": 6,
+      "ocr_lines": [
+        "CERTIFICATE OF COMPLETION",
+        "Awarded to: Meena lyer",
+        "PHOTO",
+        "Course: Road Safety",
+        "Date: 05-08-2026",
+        "SPECIMEN - NOT A REAL DOCUMENT"
+      ],
+      "exact_field_accuracy": 0.75,
+      "mean_text_similarity": 0.987
+    }
+  ],
+  "face_matching": {
+    "pairs_tested": 198,
+    "true_accept": 95,
+    "false_reject": 4,
+    "false_accept": 0,
+    "true_reject": 99,
+    "no_face": 2,
+    "accuracy": 0.98
+  }
+}
