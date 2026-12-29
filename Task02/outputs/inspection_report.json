@@ -1,0 +1,61 @@
+{
+  "records": [
+    {
+      "sample": "bridge.jpg",
+      "category": "Bridge Structure",
+      "condition": "Defect / Crack Suspected",
+      "crack_area_ratio": 0.036663,
+      "features": {
+        "mean_intensity": 136.515,
+        "std_intensity": 78.39,
+        "gradient_energy": 11550.384,
+        "laplacian_focus": 1788.862
+      },
+      "report_image": "bridge_report.png"
+    },
+    {
+      "sample": "building.jpg",
+      "category": "Building Facade",
+      "condition": "Defect / Crack Suspected",
+      "crack_area_ratio": 0.008418,
+      "features": {
+        "mean_intensity": 87.655,
+        "std_intensity": 75.727,
+        "gradient_energy": 74831.906,
+        "laplacian_focus": 7242.358
+      },
+      "report_image": "building_report.png"
+    },
+    {
+      "sample": "public_wall.jpg",
+      "category": "Public Infrastructure",
+      "condition": "Nominal",
+      "crack_area_ratio": 0.0,
+      "features": {
+        "mean_intensity": 149.504,
+        "std_intensity": 9.006,
+        "gradient_energy": 2532.13,
+        "laplacian_focus": 793.465
+      },
+      "report_image": "public_wall_report.png"
+    },
+    {
+      "sample": "road.jpg",
+      "category": "Road Surface",
+      "condition": "Defect / Crack Suspected",
+      "crack_area_ratio": 0.009792,
+      "features": {
+        "mean_intensity": 115.031,
+        "std_intensity": 56.669,
+        "gradient_energy": 65899.461,
+        "laplacian_focus": 18208.97
+      },
+      "report_image": "road_report.png"
+    }
+  ],
+  "stage_contributions": {
+    "low_level": "Suppresses sensor noise and highlights structural discontinuities.",
+    "mid_level": "Isolates localized defects (cracks/spalling) and quantifies texture statistics.",
+    "high_level": "Maps segmented evidence to actionable maintenance priorities and asset classes."
+  }
+}
