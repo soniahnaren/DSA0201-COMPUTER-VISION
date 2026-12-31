@@ -1,0 +1,288 @@
+{
+  "generated_views": true,
+  "views_used": 14,
+  "rms_reprojection_error_px": 0.285,
+  "intrinsic_matrix": [
+    [
+      599.08,
+      0.0,
+      319.41
+    ],
+    [
+      0.0,
+      599.05,
+      240.79
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_k1_k2_p1_p2_k3": [
+    -0.2953,
+    0.3248,
+    0.0002,
+    0.0003,
+    -0.8226
+  ],
+  "extrinsics": [
+    {
+      "image": "synthetic_00.png",
+      "rotation_vector": [
+        -0.33,
+        -0.21,
+        0.121
+      ],
+      "translation_mm": [
+        -81.7,
+        -106.9,
+        442.3
+      ]
+    },
+    {
+      "image": "synthetic_01.png",
+      "rotation_vector": [
+        0.16,
+        -0.371,
+        0.088
+      ],
+      "translation_mm": [
+        -46.0,
+        -97.7,
+        367.9
+      ]
+    },
+    {
+      "image": "synthetic_02.png",
+      "rotation_vector": [
+        -0.121,
+        -0.394,
+        -0.09
+      ],
+      "translation_mm": [
+        -99.8,
+        -90.2,
+        392.1
+      ]
+    },
+    {
+      "image": "synthetic_03.png",
+      "rotation_vector": [
+        0.36,
+        0.078,
+        -0.101
+      ],
+      "translation_mm": [
+        -50.2,
+        -10.7,
+        422.4
+      ]
+    },
+    {
+      "image": "synthetic_04.png",
+      "rotation_vector": [
+        0.137,
+        0.057,
+        0.108
+      ],
+      "translation_mm": [
+        -128.3,
+        -55.1,
+        437.1
+      ]
+    },
+    {
+      "image": "synthetic_05.png",
+      "rotation_vector": [
+        -0.166,
+        0.111,
+        -0.123
+      ],
+      "translation_mm": [
+        -64.4,
+        -53.4,
+        406.3
+      ]
+    },
+    {
+      "image": "synthetic_06.png",
+      "rotation_vector": [
+        -0.107,
+        -0.044,
+        0.11
+      ],
+      "translation_mm": [
+        -123.2,
+        -82.7,
+        452.7
+      ]
+    },
+    {
+      "image": "synthetic_07.png",
+      "rotation_vector": [
+        -0.015,
+        -0.155,
+        0.125
+      ],
+      "translation_mm": [
+        -40.2,
+        -74.3,
+        473.9
+      ]
+    },
+    {
+      "image": "synthetic_08.png",
+      "rotation_vector": [
+        0.082,
+        -0.283,
+        -0.109
+      ],
+      "translation_mm": [
+        -99.9,
+        -18.9,
+        363.5
+      ]
+    },
+    {
+      "image": "synthetic_09.png",
+      "rotation_vector": [
+        0.309,
+        0.186,
+        0.103
+      ],
+      "translation_mm": [
+        -96.7,
+        -61.0,
+        392.4
+      ]
+    },
+    {
+      "image": "synthetic_10.png",
+      "rotation_vector": [
+        0.274,
+        -0.37,
+        -0.023
+      ],
+      "translation_mm": [
+        -138.0,
+        -56.1,
+        404.6
+      ]
+    },
+    {
+      "image": "synthetic_11.png",
+      "rotation_vector": [
+        0.166,
+        -0.373,
+        -0.185
+      ],
+      "translation_mm": [
+        -44.2,
+        -3.6,
+        352.2
+      ]
+    },
+    {
+      "image": "synthetic_12.png",
+      "rotation_vector": [
+        0.12,
+        0.069,
+        0.046
+      ],
+      "translation_mm": [
+        -130.4,
+        -101.4,
+        437.6
+      ]
+    },
+    {
+      "image": "synthetic_13.png",
+      "rotation_vector": [
+        -0.055,
+        0.345,
+        0.161
+      ],
+      "translation_mm": [
+        -98.0,
+        -77.2,
+        463.9
+      ]
+    }
+  ],
+  "world_to_image_examples": [
+    {
+      "world_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "projected_px": [
+        211.60000610351562,
+        99.69999694824219
+      ],
+      "detected_px": [
+        211.5,
+        99.80000305175781
+      ]
+    },
+    {
+      "world_mm": [
+        200.0,
+        0.0,
+        0.0
+      ],
+      "projected_px": [
+        457.0,
+        147.10000610351562
+      ],
+      "detected_px": [
+        457.5,
+        147.10000610351562
+      ]
+    },
+    {
+      "world_mm": [
+        0.0,
+        125.0,
+        0.0
+      ],
+      "projected_px": [
+        183.89999389648438,
+        256.29998779296875
+      ],
+      "detected_px": [
+        184.10000610351562,
+        256.1000061035156
+      ]
+    },
+    {
+      "world_mm": [
+        200.0,
+        125.0,
+        0.0
+      ],
+      "projected_px": [
+        456.8999938964844,
+        295.6000061035156
+      ],
+      "detected_px": [
+        456.5,
+        295.6000061035156
+      ]
+    }
+  ],
+  "line_straightness_error_px": {
+    "original": 0.307,
+    "undistorted": 0.134
+  },
+  "true_values": {
+    "focal": 600,
+    "principal_point": [
+      320,
+      240
+    ],
+    "k1": -0.28,
+    "k2": 0.09
+  }
+}
