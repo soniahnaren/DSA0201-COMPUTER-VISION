@@ -1,0 +1,126 @@
+{
+  "generated_views": true,
+  "reference_dimension": [
+    "front_top_left",
+    "front_top_right",
+    12.0
+  ],
+  "methods": {
+    "two_views": {
+      "coordinates_m": {
+        "front_top_left": [
+          -7.274,
+          -3.987,
+          20.341
+        ],
+        "front_top_right": [
+          4.185,
+          -4.097,
+          16.783
+        ],
+        "front_bottom_right": [
+          4.17,
+          3.962,
+          16.659
+        ],
+        "front_bottom_left": [
+          -7.17,
+          3.954,
+          19.854
+        ],
+        "back_top_right": [
+          5.972,
+          -3.914,
+          22.373
+        ],
+        "back_bottom_right": [
+          5.976,
+          4.074,
+          22.095
+        ]
+      },
+      "dimensions": [
+        {
+          "from": "front_top_left",
+          "to": "front_bottom_left",
+          "estimated_m": 7.957,
+          "true_m": 8.0,
+          "error_percent": 0.54
+        },
+        {
+          "from": "front_top_right",
+          "to": "back_top_right",
+          "estimated_m": 5.872,
+          "true_m": 6.0,
+          "error_percent": 2.13
+        },
+        {
+          "from": "back_top_right",
+          "to": "back_bottom_right",
+          "estimated_m": 7.994,
+          "true_m": 8.0,
+          "error_percent": 0.08
+        }
+      ],
+      "reprojection_error_px": 0.403
+    },
+    "three_views": {
+      "coordinates_m": {
+        "front_top_left": [
+          -7.284,
+          -4.008,
+          20.368
+        ],
+        "front_top_right": [
+          4.207,
+          -4.131,
+          16.913
+        ],
+        "front_bottom_right": [
+          4.179,
+          3.964,
+          16.711
+        ],
+        "front_bottom_left": [
+          -7.197,
+          3.975,
+          19.921
+        ],
+        "back_top_right": [
+          5.986,
+          -3.905,
+          22.445
+        ],
+        "back_bottom_right": [
+          5.991,
+          4.093,
+          22.159
+        ]
+      },
+      "dimensions": [
+        {
+          "from": "front_top_left",
+          "to": "front_bottom_left",
+          "estimated_m": 7.996,
+          "true_m": 8.0,
+          "error_percent": 0.05
+        },
+        {
+          "from": "front_top_right",
+          "to": "back_top_right",
+          "estimated_m": 5.816,
+          "true_m": 6.0,
+          "error_percent": 3.07
+        },
+        {
+          "from": "back_top_right",
+          "to": "back_bottom_right",
+          "estimated_m": 8.003,
+          "true_m": 8.0,
+          "error_percent": 0.04
+        }
+      ],
+      "reprojection_error_px": 0.766
+    }
+  }
+}
