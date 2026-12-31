@@ -1,0 +1,32 @@
+{
+  "generated_scene": true,
+  "baseline_m": 0.54,
+  "focal_px": 725.6,
+  "median_vertical_offset_px": {
+    "before": 5.76,
+    "after_rectification": 0.0
+  },
+  "objects": [
+    {
+      "object": "truck",
+      "disparity_px": 13.31,
+      "estimated_m": 29.43,
+      "true_m": 30.0,
+      "error_percent": 1.89
+    },
+    {
+      "object": "car",
+      "disparity_px": 26.0,
+      "estimated_m": 15.07,
+      "true_m": 15.0,
+      "error_percent": 0.46
+    },
+    {
+      "object": "motorcycle",
+      "disparity_px": 49.0,
+      "estimated_m": 8.0,
+      "true_m": 8.0,
+      "error_percent": 0.05
+    }
+  ]
+}
