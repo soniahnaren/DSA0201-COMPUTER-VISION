@@ -1,0 +1,26 @@
+{
+  "medical": {
+    "generated_image": true,
+    "regions_flagged": 2
+  },
+  "retrieval": {
+    "query": "urban_01.jpg",
+    "top3": [
+      "urban_03.jpg",
+      "road.jpg",
+      "urban_04.jpg"
+    ]
+  },
+  "video": {
+    "video": "demo_traffic.mp4",
+    "frames": 100,
+    "frames_with_motion": 99,
+    "keyframe_numbers": [
+      0
+    ]
+  },
+  "vr_ar": {
+    "objects_labelled": 29,
+    "marker_found": true
+  }
+}
