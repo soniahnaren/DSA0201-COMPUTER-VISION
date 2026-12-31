@@ -3,3 +3,4 @@ numpy
 rapidocr-onnxruntime
 scikit-learn
 pillow
+matplotlib

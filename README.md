@@ -1,10 +1,10 @@
-# DSA02 Computer Vision with OpenCV: Assignment 1 (Tasks 1-7)
+# DSA02 Computer Vision with OpenCV: Assignment 1 (Tasks 1-9)
 
 - Name: ______
 - Register number: ______
 - GitHub link: ______
 - Python: 3.12
-- Libraries: OpenCV 4.14, NumPy, RapidOCR, scikit-learn, Pillow
+- Libraries: OpenCV 4.14, NumPy, RapidOCR, scikit-learn, Pillow, Matplotlib
 
 ## Install
 
@@ -36,6 +36,8 @@ Photo sources and licences are in `SOURCES.md`.
 .venv\Scripts\python Task05\task05_applications.py
 .venv\Scripts\python Task06\task06_calibration.py
 .venv\Scripts\python Task07\task07_stereo_distance.py
+.venv\Scripts\python Task08\task08_multiview.py
+.venv\Scripts\python Task09\task09_structure.py
 ```
 
 ## Results
@@ -49,8 +51,10 @@ Photo sources and licences are in `SOURCES.md`.
 | 5 | Six application areas, compared in `Task05/ANALYSIS.md` | Sample output for each area; VR is analysis and scene detection only |
 | 6 | Chessboard calibration and undistortion | 14 generated views: 0.29 px reprojection error, focal length 599 against true 600 |
 | 7 | Rectification, SGBM disparity, distance | Generated road scene: distance error under 2% |
+| 8 | SIFT, ORB, AKAZE matching, F and E matrices, epipolar lines (see `Task08/ANALYSIS.md`) | Generated views: inlier ratio 0.68-0.90; some pairs give poor rotation estimates |
+| 9 | 3D coordinates of structural points from two and three views | Generated building: dimension errors up to 3.1%, one known width sets the scale |
 
-Tasks 4 to 7 use generated inputs. To use real ones, add `Task04/data/traffic.mp4`, `Task05/data/xray.jpg`, chessboard photos in `Task06/data`, or `left.png`, `right.png` and `calib.json` in `Task07/data` (format in the script).
+Tasks 4 to 9 use generated inputs. To use real ones, add `Task04/data/traffic.mp4`, `Task05/data/xray.jpg`, chessboard photos in `Task06/data`, or `left.png`, `right.png` and `calib.json` in `Task07/data`, `view1.jpg` to `view3.jpg` in `Task08/data`, or those plus `points.json` in `Task09/data` (formats in the scripts).
 
 ## Image processing, computer vision and computer graphics
 
@@ -68,3 +72,4 @@ Tasks 4 to 7 use generated inputs. To use real ones, add `Task04/data/traffic.mp
 - Task 3 documents are generated specimens with a blank photo box; face matching is tested separately on LFW.
 - Task 4 demo video is made by sliding cut-out vehicles over a plain road. Speed uses an assumed 0.03 m per pixel and is not reported for other videos. Low light and occlusion are simulated.
 - Tasks 6 and 7 results come from rendered images, so real cameras will give larger errors.
+- Tasks 8 and 9 use rendered views. In Task 9 the corner points are the true projections with 0.5 px noise, standing in for hand-picked points.
