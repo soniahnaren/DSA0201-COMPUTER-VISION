@@ -1,0 +1,43 @@
+{
+  "video": "demo_traffic.mp4",
+  "generated_demo": true,
+  "conditions": {
+    "normal": {
+      "frames": 100,
+      "unique_ids": 3
+    },
+    "low_light": {
+      "frames": 100,
+      "unique_ids": 3
+    },
+    "occlusion": {
+      "frames": 100,
+      "unique_ids": 7
+    }
+  },
+  "vehicles": [
+    {
+      "id": 1,
+      "class": "bus",
+      "direction": "left",
+      "speed_kmh": 7.7
+    },
+    {
+      "id": 2,
+      "class": "motorcycle",
+      "direction": "right",
+      "speed_kmh": 9.7
+    },
+    {
+      "id": 3,
+      "class": "car",
+      "direction": "right",
+      "speed_kmh": 11.4
+    }
+  ],
+  "counts": {
+    "bus": 1,
+    "motorcycle": 1,
+    "car": 1
+  }
+}
